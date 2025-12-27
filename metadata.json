@@ -1,0 +1,8 @@
+{
+  "name": "TweakAI – Unlimited AI Suite",
+  "description": "A comprehensive AI productivity platform featuring high-fidelity video generation, image creation, realistic voice synthesis, and intelligent chat powered by the latest Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
